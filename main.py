@@ -6,6 +6,8 @@ feels betrayed since the 8:15 soulmate oath.
 """
 import os
 
+# Revised after a local run: the Stanley betrayal beat the
+# kettle-threat draft; soulmates at 8:15 kept as the timestamp.
 TEXT = (
     "Saw you with that giant beige Stanley. We swore we were "
     "soulmates at 8:15. Put the water down and refill me."
